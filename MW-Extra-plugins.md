@@ -1,0 +1,10 @@
+From the MediaWiki plugin repository:
+- CrossReference
+- MathJax
+- Lockdown
+- UMEduWiki
+
+OWA from https://github.com/padams/Open-Web-Analytics/ (last semi-functional "official" version was 1.5.2... Let's try with their "bleeding edge" stuff...)
+
+piwik from http://piwik.org
+
