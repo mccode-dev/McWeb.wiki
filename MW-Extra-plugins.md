@@ -1,6 +1,6 @@
 From the MediaWiki plugin repository:
 * CrossReference
-* MathJax - https://www.mediawiki.org/wiki/Extension:MathJax. Investigate if KaTeX can be used instead, claims are it is significantly faster http://khan.github.io/KaTeX/ see also http://www.intmath.com/cg5/katex-mathjax-comparison.php
+* MathJax - https://www.mediawiki.org/wiki/Extension:MathJax. See issue https://github.com/McStasMcXtrace/McWeb/issues/64
 * Lockdown
 * UMEduWiki
 * Try https://www.mediawiki.org/wiki/Extension:PdfBook for rendering all pages as PDF...
