@@ -1,10 +1,9 @@
 From the MediaWiki plugin repository:
 - CrossReference
-- MathJax
+- MathJax - investigate if KaTeX can be used instead, claims are it is significantly faster http://khan.github.io/KaTeX/
 - Lockdown
 - UMEduWiki
 
 OWA from https://github.com/padams/Open-Web-Analytics/ (last semi-functional "official" version was 1.5.2... Let's try with their "bleeding edge" stuff...)
 
 piwik from http://piwik.org
-
