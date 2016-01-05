@@ -1,6 +1,6 @@
 From the MediaWiki plugin repository:
 - CrossReference
-- MathJax - investigate if KaTeX can be used instead, claims are it is significantly faster http://khan.github.io/KaTeX/
+- MathJax - investigate if KaTeX can be used instead, claims are it is significantly faster http://khan.github.io/KaTeX/ see also http://www.intmath.com/cg5/katex-mathjax-comparison.php
 - Lockdown
 - UMEduWiki
 
