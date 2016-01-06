@@ -13,6 +13,7 @@ From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category
   * Simple unpack in extensions folder
 *  ??  UMEduWiki?? - seems not needed
 * Try https://www.mediawiki.org/wiki/Extension:PdfBook for rendering all pages as PDF...
+  * Only for mediawiki > 1.23 it seems... :-(
 
 OWA from https://github.com/padams/Open-Web-Analytics/ (last semi-functional "official" version was 1.5.2... Let's try with their "bleeding edge" stuff...)
 
