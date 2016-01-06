@@ -1,4 +1,4 @@
-From the MediaWiki plugin repository:
+From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category:All_extensions):
 * CrossReference
 * MathJax - https://www.mediawiki.org/wiki/Extension:MathJax. See issue https://github.com/McStasMcXtrace/McWeb/issues/64
 * Lockdown
