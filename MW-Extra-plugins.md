@@ -1,6 +1,11 @@
 From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category:All_extensions):
 * CrossReference
-* MathJax - https://www.mediawiki.org/wiki/Extension:MathJax. See issue https://github.com/McStasMcXtrace/McWeb/issues/64
+  * https://www.mediawiki.org/wiki/Extension:CrossReference
+  * Simple unpack in extensions folder
+* MathJax
+  * https://www.mediawiki.org/wiki/Extension:MathJax
+  * See issue https://github.com/McStasMcXtrace/McWeb/issues/64
+  * 
 * Lockdown
 * UMEduWiki
 * Try https://www.mediawiki.org/wiki/Extension:PdfBook for rendering all pages as PDF...
