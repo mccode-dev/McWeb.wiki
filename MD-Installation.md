@@ -1,0 +1,1 @@
+Download and install Moodle from https://download.moodle.org/releases/latest/
