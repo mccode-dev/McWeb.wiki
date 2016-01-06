@@ -11,7 +11,7 @@ From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category
 * Lockdown
   * Download via https://www.mediawiki.org/wiki/Special:ExtensionDistributor/Lockdown
   * Simple unpack in extensions folder
-* UMEduWiki
+*  ??  UMEduWiki?? - seems not needed
 * Try https://www.mediawiki.org/wiki/Extension:PdfBook for rendering all pages as PDF...
 
 OWA from https://github.com/padams/Open-Web-Analytics/ (last semi-functional "official" version was 1.5.2... Let's try with their "bleeding edge" stuff...)
