@@ -9,6 +9,8 @@ From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category
   * Consider upgrade to mediawiki > 1.23 and the Math extension and MathML
   * - See https://www.mediawiki.org/wiki/Extension:Math
 * Lockdown
+  * Download via https://www.mediawiki.org/wiki/Special:ExtensionDistributor/Lockdown
+  * Simple unpack in extensions folder
 * UMEduWiki
 * Try https://www.mediawiki.org/wiki/Extension:PdfBook for rendering all pages as PDF...
 
