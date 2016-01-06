@@ -5,7 +5,8 @@ From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category
 * MathJax
   * https://www.mediawiki.org/wiki/Extension:MathJax
   * See issue https://github.com/McStasMcXtrace/McWeb/issues/64
-  * 
+  * Consider upgrade to mediawiki > 1.23 and the Math extension and MathML
+  * - See https://www.mediawiki.org/wiki/Extension:Math
 * Lockdown
 * UMEduWiki
 * Try https://www.mediawiki.org/wiki/Extension:PdfBook for rendering all pages as PDF...
