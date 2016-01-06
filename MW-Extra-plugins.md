@@ -4,6 +4,7 @@ From the MediaWiki extension repository (https://www.mediawiki.org/wiki/Category
   * Simple unpack in extensions folder
 * MathJax
   * https://www.mediawiki.org/wiki/Extension:MathJax
+  * FIXME: Document how to get the "stored" version from our own repos...
   * See issue https://github.com/McStasMcXtrace/McWeb/issues/64
   * Consider upgrade to mediawiki > 1.23 and the Math extension and MathML
   * - See https://www.mediawiki.org/wiki/Extension:Math
