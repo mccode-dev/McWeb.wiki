@@ -1,0 +1,1 @@
+Install mediawiki - preferably via the Debian/Ubuntu repositories
