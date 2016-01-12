@@ -19,7 +19,6 @@ $wgMathJaxJS = array("/mathjax/MathJax.js?config=default" => "$IP/extensions/Mat
 * Other stuff
   * <pre># use parserfunctions extension (used by hide/show template)
 require_once( "$IP/extensions/ParserFunctions/ParserFunctions.php" );
-
 # To rename users in a good way without breaking links
 require_once("$IP/extensions/Renameuser/Renameuser.php");
 </pre>
