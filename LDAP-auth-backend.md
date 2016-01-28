@@ -1,2 +1,1 @@
-* [[LDAP backend Installation]]
-* [[LDAP backend configuration]]
+* [[LDAP backend Installation and configuration]]
