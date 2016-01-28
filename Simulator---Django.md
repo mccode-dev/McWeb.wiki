@@ -31,12 +31,6 @@ Download and install mcsimulator.
     $ python manage.py migrate
     $ python manage.py collect_instr
 
-...or this for mcsimulator (legacy):
-
-    $ python manage.py syncdb
-    $ python manage.py generate_docs
-    $ ./scripts/update_instr.sh
-
 Set user rights to www-data for everything:
 
     $ sudo chown -R www-data:www-data mcvenv McWeb
