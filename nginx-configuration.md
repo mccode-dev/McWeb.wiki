@@ -1,6 +1,6 @@
 Altering a copy of the default configuration for nginx is by far the easiest.
 
-### enabling php:
+### enabling php
 
     $ apt-get install php5-cli php5-fpm 
 
