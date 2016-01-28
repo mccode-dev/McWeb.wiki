@@ -1,7 +1,7 @@
 Welcome to the e-neutrons / VNT 2.0 documentation wiki!
 
+* [[Simulator / Django]]
 * [[nginx configuration]]
 * [[LDAP backend installation and configuration]]
-* [[Simulator / Django]]
 * [[Moodle]]
 * [[Mediawiki]]
