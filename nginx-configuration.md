@@ -93,3 +93,11 @@ Furthermore, the file fastcgi_params located in '/etc/nginx' must be extended a 
 
 Restart nginx.
 
+### mediawiki 
+
+
+<pre>
+	location /mediawiki {
+		alias /srv/mcweb/mediawiki;
+	}
+</pre>
