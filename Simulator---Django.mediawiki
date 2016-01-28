@@ -68,7 +68,7 @@ The ldap database has to be set up and this is done by a Python script inlcuded 
 
 where pw is the ldap admin password.
 
-### Run 
+### run 
 
 Use the following to get mcsimulator online:
 
