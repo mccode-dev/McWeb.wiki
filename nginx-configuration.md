@@ -32,7 +32,7 @@ After altering any configurations, restart nginx:
 
     $ sudo service nginx restart
 
-## nginx for moodle and enabling php:
+### nginx for moodle and enabling php:
 
 <pre>
 	rewrite ^/moodle/(.*\.php)(/)(.*)$ /moodle/$1?file=/$3 last;
