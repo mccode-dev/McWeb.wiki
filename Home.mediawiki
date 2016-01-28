@@ -5,3 +5,4 @@ Welcome to the e-neutrons / VNT 2.0 documentation wiki!
 * [[LDAP backend installation and configuration]]
 * [[Moodle]]
 * [[Mediawiki]]
+* [[Other configurations]]
