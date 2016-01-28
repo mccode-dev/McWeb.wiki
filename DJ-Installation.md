@@ -1,5 +1,3 @@
-### Install mcsimrunner_ng
-
 Get system-wide dependencies: (McStas/McXtrace is unlisted here, it needs to be installed using the normal [guidelines from mcstas.org](http://www.mcstas.org/download/install_linux/). MPI is also a requirement, for example openmpi.)
 
     $ sudo apt-get install git
