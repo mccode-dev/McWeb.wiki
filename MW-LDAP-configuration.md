@@ -1,3 +1,5 @@
+Firstly, install the extension LdapAuthentication if it is not already available in extensions/LdapAuthentication/.
+
 The stuff below goes in Localsettings.php
 <pre>
 # LDAP
@@ -29,3 +31,9 @@ $wgLDAPGroupBaseDNs = array(
   'mediawiki_risoe_dk' => 'ou=group,dc=risoe,dc=dk'
 );
 </pre>
+
+Finally execute
+<pre>
+php maintenance/update.php
+</pre>
+to apply changes to the DB
