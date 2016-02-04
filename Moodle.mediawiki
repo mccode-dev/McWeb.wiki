@@ -2,3 +2,4 @@
 * [[MD Extra plugins]]
 * [[MD LDAP configuration]]
 * [[MD extra config]]
+* [[MD moosh install]]
