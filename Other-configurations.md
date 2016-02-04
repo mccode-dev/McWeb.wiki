@@ -3,7 +3,17 @@
 How to set up phpldapadmin behind a password protected page.
 * Install via apt-get
 * Configure for local LDAP profile
-* Serve via nginx server entry
+* Serve via nginx server entry:
+<pre>
+	location /ldapadmin {
+		alias /srv/mcweb/wordpress/ldapadmin;
+		auth_basic "Restricted";
+		auth_basic_user_file /srv/mcweb/htpasswd;
+	}
+</pre>
+- with proper htpasswd generated htpasswd file in right location
+<pre>htpasswd passwordfile username password
+</pre>
 
 ### changepassword
 
