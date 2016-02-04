@@ -95,16 +95,12 @@ You shold be able to test the server at this point, using the super user your cr
 * Use crontab to set the cronjobs in McWeb/scripts/cronjobs.txt (user: www-data).
 
 ### aopt
-
-
-
-   45  apt-get install freeglut3
-   49  apt-get install libxvidcore
-   50  apt-get install libxvidcore4 
-   52  apt-get install libx264-142 
-   54  apt-get install libspeex1 
-   56  apt-get install libschroedinger-1.0-0 
-   58  apt-get install libopus0 
-   60  apt-get install libmp3lame0 
-   62  apt-get install libgsm1
-   64  apt-get install libva1 
+Install support libraries for the sandboxed aopt tool (borrowed from an Instant Player package for Ubuntu)
+<pre>
+sudo apt-get install freeglut3 libxvidcore libxvidcore4 libx264-142 libspeex1 libschroedinger-1.0-0 libopus0 libmp3lame0 libgsm1 libva1 
+</pre>
+Put a link to aopt.sh in /usr/local/bin:
+<pre>
+cd /srv/mcweb/McWeb/aopt-sandbox
+sudo ln -s $PWD/aopt.sh /usr/local/bin
+</pre>
