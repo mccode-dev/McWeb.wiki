@@ -93,3 +93,18 @@ You shold be able to test the server at this point, using the super user your cr
 ### other configuration
 
 * Use crontab to set the cronjobs in McWeb/scripts/cronjobs.txt (user: www-data).
+
+### aopt
+
+
+
+   45  apt-get install freeglut3
+   49  apt-get install libxvidcore
+   50  apt-get install libxvidcore4 
+   52  apt-get install libx264-142 
+   54  apt-get install libspeex1 
+   56  apt-get install libschroedinger-1.0-0 
+   58  apt-get install libopus0 
+   60  apt-get install libmp3lame0 
+   62  apt-get install libgsm1
+   64  apt-get install libva1 
