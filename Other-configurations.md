@@ -1,10 +1,18 @@
 ### phpLDAPadmin
 
 How to set up phpldapadmin behind a password protected page.
+* Install via apt-get
+* Configure for local LDAP profile
+* Serve via nginx server entry
 
 ### changepassword
 
-How to install the change LDAP password widget.
+How to install the change LDAP password widget 'self-service-password'
+* Download Debian package from http://ltb-project.org/wiki/documentation/self-service-password/0.9/start and install it
+* Package php files will be installed to /usr/share/self-service-password/
+* Put/edit config.inc.php from the repo in /usr/share/self-service-password/conf/config.inc.php 
+* Put style.css and e-neutrons-logo-blue-small.png from repo in /usr/share/self-service-password/style
+* Enable as ordinary php application in Nginx, e.g. by putting a link to the folder in an already served php area...
 
 ### frontpage 
 
