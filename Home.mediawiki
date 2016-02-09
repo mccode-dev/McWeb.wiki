@@ -6,3 +6,7 @@ Welcome to the e-neutrons / VNT 2.0 documentation wiki!
 * [[Moodle]]
 * [[Mediawiki]]
 * [[Other configurations]]
+
+Local configuration steps:
+
+* [[Local setup configurations]]
