@@ -48,6 +48,9 @@ Check that it works by running
 
     $ sudo /etc/init.d/uwsgi_mcweb start
 
+To ensure that the script always starts at machine bootup, use
+    $ sudo update-rc.d uwsgi_mcweb defaults
+
 ### LDAP
 
 Install open ldap "slapd" and ldap-utils: 
