@@ -11,4 +11,8 @@
   * First name <pre>cn</pre>
   * Surname <pre>sn</pre>
   * Email address <pre>mail</pre>
-  
+
+  ### Configure Moodle to use the "self service password" for password resets etc.
+
+In Plugins -> Authentication -> Manage Authentication -> Common Settings (below in page)
+    - insert e.g. https://www.e-neutrons.org/?page_id=268 as the value in Forgotten password URL
