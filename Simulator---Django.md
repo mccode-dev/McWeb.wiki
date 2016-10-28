@@ -27,7 +27,7 @@ Download and install mcsimulator.
 
     $ source mcvenv/bin/activate
     $ git clone https://github.com/McStasMcXtrace/McWeb
-    $ cd McWeb
+    $ cd McWeb/mcsimrunner_ng/
     $ python manage.py migrate
     $ python manage.py collect_instr
 
