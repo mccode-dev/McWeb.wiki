@@ -16,6 +16,11 @@ If your system already includes a webserver like apache2, you may need to run th
 
 Set up the virtual environment "mcvenv" and pip dependencies into it:
 
+    $ cd /srv
+    $ sudo mkdir mcweb
+    $ sudo chown www-data:www-data mcweb
+    $ sudo -u www-data -s  (and perform the rest as www-data..)
+    $ cd mcweb
     $ virtualenv mcvenv
     $ source mcvenv/bin/activate
     $ pip install -I Django==1.8.2
