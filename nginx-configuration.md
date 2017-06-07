@@ -18,10 +18,10 @@ Altering a copy of the default configuration for nginx is by far the easiest.
     # simulator
     rewrite ^/simulator/(.*)$ /;
     location /static {
-        alias      /srv/mcweb/McWeb/mcsimrunner_ng/static;
+        alias      /srv/mcweb/McWeb/mcsimrunner/static;
     }
     location /out {
-        alias      /srv/mcweb/McWeb/mcsimrunner_ng/out;
+        alias      /srv/mcweb/McWeb/mcsimrunner/out;
     }
     location / {
         uwsgi_pass unix:/srv/mcweb/McWeb/mcweb.sock;
