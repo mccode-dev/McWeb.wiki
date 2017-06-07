@@ -46,7 +46,7 @@ Download and install mcsimulator.
 
 In <code>McWeb/uwsgi_mcweb.ini</code>, change the paths in the to correspond to your setup (must be absolute).
 
-Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi</code>. Create a symlink of this in <code>/etc/init.d/</code>, e.g.:
+Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi_mcweb</code>. Create a symlink of this in <code>/etc/init.d/</code>, e.g.:
 
     $ ln -s /srv/mcweb/McWeb/scripts/uwsgi /etc/init.d/uwsgi_mcweb
 
