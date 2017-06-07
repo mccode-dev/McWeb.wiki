@@ -82,7 +82,7 @@ Use the following to get mcsimulator online:
 
     $ sudo service nginx start/stop/status
 
-NOTE: You must stop and start the webserver for changes to static content to take effect (and thus, after installing mcsimulator). You must also stop apache2, if it is running on your system (sudo service apache2 stop). Finally, please note that the entire path of folders containing the web app, all the way to "/", must have rx rights on them for www-data.
+NOTE: You must stop and start the webserver for changes to static content to take effect. (You must also stop apache2, if it is running on your system (sudo service apache2 stop).) Finally, please note that the entire path of folders containing the web app, all the way to "/", must have rx rights on them for www-data.
 
 You should be able to test the server at this point, using the super user your created at install time. You should also be able to use the admin site (/admin), but you may not be able to simulate until you have added users to groups (see below). 
 
