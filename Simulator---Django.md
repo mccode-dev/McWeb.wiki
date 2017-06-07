@@ -48,7 +48,7 @@ In <code>McWeb/uwsgi_mcweb.ini</code>, change the paths in the to correspond to 
 
 Appropriately change the VIRTUALENV and DIR variable values in the file <code>McWeb/scripts/uwsgi_mcweb</code>. Create a symlink of this in <code>/etc/init.d/</code>, e.g.:
 
-    $ ln -s /srv/mcweb/McWeb/scripts/uwsgi /etc/init.d/uwsgi_mcweb
+    $ ln -s /srv/mcweb/McWeb/scripts/uwsgi_mcweb /etc/init.d/uwsgi_mcweb
 
 Check that it works by running 
 
