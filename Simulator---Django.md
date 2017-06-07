@@ -30,9 +30,8 @@ NOTE: You may have to sudo to build uwsgi, in which case you must use the absolu
 
 Download and install mcsimulator.
 
-    $ source mcvenv/bin/activate
     $ git clone https://github.com/McStasMcXtrace/McWeb
-    $ cd McWeb/mcsimrunner_ng/
+    $ cd McWeb/mcsimrunner/
     $ python manage.py migrate
     $ python manage.py collect_instr
 
