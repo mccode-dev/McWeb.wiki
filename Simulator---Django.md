@@ -3,7 +3,7 @@
 Get system-wide dependencies: (McStas/McXtrace is unlisted here, it needs to be installed using the normal [guidelines from mcstas.org](http://www.mcstas.org/download/install_linux/). MPI is also a requirement, for example openmpi.)
 
     $ sudo apt-get install git
-    $ sudo apt-get install libopenmpi-dev
+    $ sudo apt-get install libopenmpi-dev openmpi-bin
     $ sudo apt-get install libsasl2-dev python-dev libldap2-dev libssl-dev
     $ sudo apt-get install python-virtualenv
     $ sudo apt-get install makepasswd
