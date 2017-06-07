@@ -25,7 +25,7 @@ Altering a copy of the default configuration for nginx is by far the easiest.
     }
     location / {
         uwsgi_pass unix:/srv/mcweb/McWeb/mcweb.sock;
-        include    /srv/mcweb/McWeb/nginx/uwsgi_params; #these also exist in /etc/nginx/
+        include    /etc/nginx/uwsgi_params;
     }
 
     rewrite ^/moodle/(.*\.php)(/)(.*)$ /moodle/$1?file=/$3 last;
