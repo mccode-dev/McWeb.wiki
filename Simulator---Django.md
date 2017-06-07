@@ -101,14 +101,3 @@ NOTE: You must stop and start the webserver for changes to static content to tak
 ### other configuration
 
 * Use crontab to set the cronjobs in McWeb/scripts/cronjobs.txt (user: www-data).
-
-### aopt
-Install support libraries for the sandboxed aopt tool (borrowed from an Instant Player package for Ubuntu)
-<pre>
-sudo apt-get install freeglut3 libxvidcore4 libx264-142 libspeex1 libschroedinger-1.0-0 libopus0 libmp3lame0 libgsm1 libva1 libopenexr6 libxtst6
-</pre>
-Put a link to aopt.sh in /usr/local/bin:
-<pre>
-cd /srv/mcweb/McWeb/aopt-sandbox
-sudo ln -s $PWD/aopt.sh /usr/local/bin
-</pre>
