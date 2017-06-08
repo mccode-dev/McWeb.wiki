@@ -9,6 +9,6 @@ When prompted for the ldap admin password, keep in mind that this is required to
 The ldap database has to be set up and this is done by a Python script inlcuded with the mcstas simulator app. Go to the directory .../McWeb/mcsimrunner/ and run the following as www-data:
 
     $ source ../../mcvenv/bin/activate
-    $ python manage.py ldap_initdb <ldap admin password>
+    $ python manage.py ldap_initdb <pw>
 
 where pw is the ldap admin password.
