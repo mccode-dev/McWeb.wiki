@@ -4,3 +4,4 @@
 * [[MD extra config]]
 * [[MD moosh install]]
 * [[MD backup and restore via Moosh]]
+* [[MD Enabling coursemanage backup/restore]]
