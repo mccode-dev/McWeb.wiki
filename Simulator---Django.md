@@ -97,3 +97,6 @@ NOTE: You must stop and start the webserver for changes to static content to tak
 ### other configuration
 
 * Use crontab to set the cronjobs in McWeb/scripts/cronjobs.txt (user: www-data).
+* Create a Django superuser and add her to LDAP with e.g.
+ * python manage.py createsuperuser ...
+ * python manage.py ldap_adduser ...
