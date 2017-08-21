@@ -1,3 +1,16 @@
-1. Install a Debian 9 system - preferably including openssh-server and sudo
+1. Install a Debian 9 system - preferably including openssh-server, wget and sudo
 
-2. Transfer the 
+2. Transfer the latest version of our [installation bootstrap script](https://github.com/McStasMcXtrace/McWeb/blob/master/scripts/bootstrap.sh) to the machine, e.g. via wget or scp. Place it in e.g. /tmp
+
+3. If you have a mediawiki backup from an previous system (generate it via the [medawiki backup script](https://github.com/McStasMcXtrace/McWeb/blob/master/scripts/mediawiki-backup/backup_all.sh), place that folder also in e.g. /tmp
+
+4. As root, cd to /tmp and run ./bootstrap.sh [mediawiki_backup_folder_DATE]. (The mediawiki backup folder is optional, but recommended!)
+
+This will
+* Install mcstas, nginx our Django web simulator, moodle and mediawiki - with all needed dependencies and with a set of default nginx "sites", as shown below.
+* The script will prompt you for relevant passwords. (You will have to give a password typically one or three times - in the first case the script takes care of setting the password, in the latter case a Debian package requests a password after which the script ask what it was for further configuration.
+* Key accounts/passwords are set up for MySQL access (moodle), PostgreSQL access (mediawiki), LDAP (Django-apps, moodle and mediawiki), plus the definition of a Django administration account.
+* After a successful run you will get a summary of passwords and accounts printed to your terminal - looking like this:
+
+
+5. Let's assume your system is running on the IP address 192.168.33.159 - after installation the following "sites"/url's are set up for you:
