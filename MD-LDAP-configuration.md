@@ -5,7 +5,7 @@
  * LDAP encoding utf-8
  * Page Size 250
  * No bind settings - but select <pre>Yes</pre> to **NOT** store passwords in the Moodle DB
- * Context as <pre>ou=users,dc=domainname,dc=basedomain</pre>
+ * Contexts as <pre>ou=users,dc=domainname,dc=basedomain</pre>
  * User attribute as <pre>uid</pre>
  * Data mapping
   * First name <pre>cn</pre>
