@@ -69,15 +69,8 @@ Installing
 -->qtype_regexp
 ++ Success ++
 Done
-www-data@debian:/srv/mcweb/moodle$ moosh plugin-install local_analytics 2017061300
-Installing
-	name:    local_analytics
-	version: 2017061300
--->qtype_algebra
-++ Success ++
-Done
 </pre>
- * 5.4 - Once Piwik below has been configured, please set up the local_analytics plugin accordingly via the moodle admin interface.
+ * 5.4 - Once Piwik below has been configured, optionally install and set up the local_analytics plugin accordingly via the moodle admin interface - see https://moodle.org/plugins/local_analytics
 
 6. Next is Piwik, consult http://192.168.33.159/piwik/. Please set up the database with MySQLi access via the account above. Database name could be e.g. piwik, and set up "websites" corresponding to your moodle and mediawiki installations.
 
