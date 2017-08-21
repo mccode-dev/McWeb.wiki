@@ -70,7 +70,8 @@ Installing
 ++ Success ++
 Done
 </pre>
- * 5.4 - Once Piwik below has been configured, optionally install and set up the local_analytics plugin accordingly via the moodle admin interface - see https://moodle.org/plugins/local_analytics
+ * 5.4 - Please check for notifications from the moodle system at http://192.168.33.159/moodle/admin/index.php?cache=1
+ * 5.5 - Once Piwik below has been configured, optionally install and set up the local_analytics plugin accordingly via the moodle admin interface - see https://moodle.org/plugins/local_analytics ( also requires a visit to http://192.168.33.159/moodle/admin/index.php?cache=1 )
 
 6. Next is Piwik, consult http://192.168.33.159/piwik/. Please set up the database with MySQLi access via the account above. Database name could be e.g. piwik, and set up "websites" corresponding to your moodle and mediawiki installations.
 
