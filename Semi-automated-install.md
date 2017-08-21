@@ -37,7 +37,7 @@ email-adress: admin@localhost
 </pre>
 
 
-5. Let's assume your system is running on the IP address 192.168.33.159 - after installation the following "sites"/url's are set up for you:
+5. Let's assume your system is running on the IP address 192.168.33.159 - after installation the following "sites"/url's are set up for you, some of which are still pending installation (Moodle, Piwik...) - so please consult these first!
  * 5.1 - McWeb/Django simulator site at http://192.168.33.159/
  * 5.2 - Django admin site at http://192.168.33.159/admin/
  * 5.3 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
