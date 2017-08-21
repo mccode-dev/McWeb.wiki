@@ -71,12 +71,16 @@ Installing
 Done
 </pre>
 
-6. Next is Piwik, consult http://192.168.33.159/piwik/ 
+6. Next is Piwik, consult http://192.168.33.159/piwik/. Please set up the database with MySQLi access via the account above. Database name could be e.g. piwik, and set up "websites" corresponding to your moodle and mediawiki installations.
 
- * 5.1 - McWeb/Django simulator site at http://192.168.33.159/
- * 5.2 - Django admin site at http://192.168.33.159/admin/
- * 5.3 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
- * 5.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
- * 5.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
- * 5.6 - Non-configured Moodle site at http://192.168.33.159/moodle/
- * 5.7 - Non-configured Piwik tracking site at http://192.168.33.159/piwik/  
+7. Optionally now create / restore a Moodle course via 
+ * 7.1 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
+ * 7.2 - (Store a copy of a earlier course template in /srv/mcweb/moodle-course-templates/ for it to appear in the above site)
+
+8. As a summary, the following sites should now be available on your machine:
+ * 8.1 - McWeb (McStas) simulator tool at http://192.168.33.159/
+ * 8.2 - Platform course and "bulk" user addition manager at http://192.168.33.159/coursemanage/
+ * 8.3 - Platform "userlist" admin site at http://192.168.33.159/login_au/
+ * 8.4 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
+ * 8.5 - Manually configured Moodle site at http://192.168.33.159/moodle/
+ * 8.6 - Manually configured Piwik tracking site at http://192.168.33.159/piwik/  
