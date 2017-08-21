@@ -43,11 +43,15 @@ email-adress: admin@localhost
  * 5.3 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
  * 5.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
  * 5.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
- * 5.6 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
- * 5.7 - Non-configured Moodle site at http://192.168.33.159/moodle/
- * 5.8 - Non-configured Piwik tracking site at http://192.168.33.159/piwik/
+ * 5.6 - Non-configured Moodle site at http://192.168.33.159/moodle/
+ * 5.7 - Non-configured Piwik tracking site at http://192.168.33.159/piwik/
 
-6. Please proceed by
- * 6.1 - Finishing off the Moodle installation at http://192.168.33.159/moodle/, including
-  * Setting up LDAP (Administration -> Plugins -> Authentication ... and follow the instructions 
+6. Please proceed by finishing off the Moodle installation
+ * 6.1 - Go to http://192.168.33.159/moodle/ and follow instructions
+ * 6.2 - Set up LDAP (Administration -> Plugins -> Authentication ... and [follow the instructions found here](https://github.com/McStasMcXtrace/McWeb/wiki/MD-LDAP-configuration)
+ * 6.3 - Go back to the terminal, cd to /srv/mcweb/moodle and execute the commands
+<pre>
+root@debian:/srv/mcweb/moodle# sudo -u www-data -s
+
+</pre>
   
