@@ -37,19 +37,10 @@ email-adress: admin@localhost
 </pre>
 
 
-5. Let's assume your system is running on the IP address 192.168.33.159 - after installation the following "sites"/url's are set up for you, **some of which are still pending installation (Moodle, Piwik...) - so please consult these first**!
- * 5.1 - McWeb/Django simulator site at http://192.168.33.159/
- * 5.2 - Django admin site at http://192.168.33.159/admin/
- * 5.3 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
- * 5.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
- * 5.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
- * 5.6 - Non-configured Moodle site at http://192.168.33.159/moodle/
- * 5.7 - Non-configured Piwik tracking site at http://192.168.33.159/piwik/
-
-6. Please proceed by finishing off the Moodle installation
- * 6.1 - Go to http://192.168.33.159/moodle/ and follow instructions
- * 6.2 - Set up LDAP http://192.168.33.159/moodle/admin/settings.php?section=authsettingldap - [following the instructions found here](https://github.com/McStasMcXtrace/McWeb/wiki/MD-LDAP-configuration)
- * 6.3 - Go back to the terminal, cd to /srv/mcweb/moodle and execute the commands
+5. Let's assume your system is running on the IP address 192.168.33.159 - after the script finishes, a number of softwares are **still pending installation (Moodle, Piwik...) - so please consult these first**! Moodle first:
+ * 5.1 - Go to http://192.168.33.159/moodle/ and follow instructions to finish off the Moodle installation
+ * 5.2 - Set up LDAP http://192.168.33.159/moodle/admin/settings.php?section=authsettingldap - [following the instructions found here](https://github.com/McStasMcXtrace/McWeb/wiki/MD-LDAP-configuration)
+ * 5.3 - Go back to the terminal, cd to /srv/mcweb/moodle and execute the commands
 <pre>
 root@debian:/srv/mcweb/moodle# sudo -u www-data -s
 www-data@debian:/srv/mcweb/moodle$ moosh plugin-install qbehaviour_regexpadaptivewithhelpnopenalty 2017050100
@@ -80,4 +71,12 @@ Installing
 Done
 </pre>
 
-  
+6. Next is Piwik, consult http://192.168.33.159/piwik/ 
+
+ * 5.1 - McWeb/Django simulator site at http://192.168.33.159/
+ * 5.2 - Django admin site at http://192.168.33.159/admin/
+ * 5.3 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
+ * 5.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
+ * 5.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
+ * 5.6 - Non-configured Moodle site at http://192.168.33.159/moodle/
+ * 5.7 - Non-configured Piwik tracking site at http://192.168.33.159/piwik/  
