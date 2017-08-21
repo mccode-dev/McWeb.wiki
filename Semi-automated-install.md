@@ -48,7 +48,7 @@ email-adress: admin@localhost
 
 6. Please proceed by finishing off the Moodle installation
  * 6.1 - Go to http://192.168.33.159/moodle/ and follow instructions
- * 6.2 - Set up LDAP (Administration -> Plugins -> Authentication ... and [follow the instructions found here](https://github.com/McStasMcXtrace/McWeb/wiki/MD-LDAP-configuration)
+ * 6.2 - Set up LDAP http://192.168.33.159/moodle/admin/settings.php?section=authsettingldap - [following the instructions found here](https://github.com/McStasMcXtrace/McWeb/wiki/MD-LDAP-configuration)
  * 6.3 - Go back to the terminal, cd to /srv/mcweb/moodle and execute the commands
 <pre>
 root@debian:/srv/mcweb/moodle# sudo -u www-data -s
