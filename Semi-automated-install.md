@@ -52,6 +52,37 @@ email-adress: admin@localhost
  * 6.3 - Go back to the terminal, cd to /srv/mcweb/moodle and execute the commands
 <pre>
 root@debian:/srv/mcweb/moodle# sudo -u www-data -s
+www-data@debian:/srv/mcweb/moodle$ moosh plugin-list | grep regexp
+qbehaviour_regexpadaptivewithhelp,2.1,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,https://moodle.org/plugins/download.php/13919/qbehaviour_regexpadaptivewithhelp_moodle33_2017050100.zip
+qbehaviour_regexpadaptivewithhelpnopenalty,2.1,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,https://moodle.org/plugins/download.php/13920/qbehaviour_regexpadaptivewithhelpnopenalty_moodle33_2017050100.zip
+qtype_regexp,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,https://moodle.org/plugins/download.php/13921/qtype_regexp_moodle33_2017050100.zip
+www-data@debian:/srv/mcweb/moodle$ moosh plugin-install qbehaviour_regexpadaptivewithhelpnopenalty 2017050100
+Installing
+	name:    qbehaviour_regexpadaptivewithhelpnopenalty
+	version: 2017050100
+Done
+www-data@debian:/srv/mcweb/moodle$ moosh plugin-install qbehaviour_regexpadaptivewithhelp 2017050100
+Installing
+	name:    qbehaviour_regexpadaptivewithhelp
+	version: 2017050100
+-->qbehaviour_regexpadaptivewithhelpnopenalty
+++ Success ++
+Done
+www-data@debian:/srv/mcweb/moodle$ moosh plugin-install qtype_regexp 2017050100
+Installing
+	name:    qtype_regexp
+	version: 2017050100
+-->qbehaviour_regexpadaptivewithhelp
+++ Success ++
+Done
+www-data@debian:/srv/mcweb/moodle$ moosh plugin-install -f qtype_algebra 2016012400
+Installing
+	name:    qtype_algebra
+	version: 2016012400
+-->qtype_regexp
+++ Success ++
+Done
 
 </pre>
+
   
