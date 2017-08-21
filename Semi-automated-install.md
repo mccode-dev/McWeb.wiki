@@ -38,3 +38,16 @@ email-adress: admin@localhost
 
 
 5. Let's assume your system is running on the IP address 192.168.33.159 - after installation the following "sites"/url's are set up for you:
+ * 5.1 - McWeb/Django simulator site at http://192.168.33.159/
+ * 5.2 - Django admin site at http://192.168.33.159/admin/
+ * 5.3 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
+ * 5.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
+ * 5.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
+ * 5.6 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
+ * 5.7 - Non-configured Moodle site at http://192.168.33.159/moodle/
+ * 5.8 - Non-configured Piwik tracking site at http://192.168.33.159/piwik/
+
+6. Please proceed by
+ * 6.1 - Finishing off the Moodle installation at http://192.168.33.159/moodle/, including
+  * Setting up LDAP (Administration -> Plugins -> Authentication ... and follow the instructions 
+  
