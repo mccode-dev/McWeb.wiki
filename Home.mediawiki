@@ -1,5 +1,9 @@
 Welcome to the e-neutrons / VNT 2.0 documentation wiki!
 
+* [[Semi-automated install]]
+
+__________________________________________________
+Original documentation:
 * [[Simulator / Django]]
 * [[nginx configuration]]
 * [[LDAP backend installation and configuration]]
