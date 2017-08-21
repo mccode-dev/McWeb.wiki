@@ -11,6 +11,30 @@ This will
  * 4.2 The script will prompt you for relevant passwords. (You will have to give a password typically one or three times - in the first case the script takes care of setting the password, in the latter case a Debian package requests a password after which the script ask what it was for further configuration.
  * 4.3 Key accounts/passwords are set up for MySQL access (moodle), PostgreSQL access (mediawiki), LDAP (Django-apps, moodle and mediawiki), plus the definition of a Django administration account.
  * 4.4 After a successful run you will get a summary of passwords and accounts printed to your terminal - looking like this:
+<pre>
+Essential setup done, here is a summary:
+
+LDAP setup:
+domainname: dc=mcstas,dc=org
+admin string: cn=admin,dc=mcstas,dc=org
+password: zxcvbn
+
+MySQL setup:
+username: root
+password: qwerty
+
+PosgreSQL/mediawiki setup:
+username: wikiuser
+password: asdfgh
+database: my_wiki
+
+Django setup:
+username: djangoadmin
+password: qazwsxedc
+email-adress: admin@localhost
+
+[ ok ] Starting system uwsgi_mcweb daemon:.
+</pre>
 
 
 5. Let's assume your system is running on the IP address 192.168.33.159 - after installation the following "sites"/url's are set up for you:
