@@ -11,7 +11,8 @@ This will
  * 4.2 The script will prompt you for relevant passwords. (You will have to give a password typically one or three times - in the first case the script takes care of setting the password, in the latter case a Debian package requests a password after which the script ask what it was for further configuration.
  * 4.3 Key accounts/passwords are set up for MySQL access (moodle), PostgreSQL access (mediawiki), LDAP (Django-apps, moodle and mediawiki), plus the definition of a Django administration account.
  * 4.4 Set up an LDAP-password changer software (ssp)
- * 4.5 After a successful run you will get a summary of passwords and accounts printed to your terminal - looking like this:
+ * 4.5 Set up a simple static-html based landing page at /landing/
+ * 4.6 After a successful run you will get a summary of passwords and accounts printed to your terminal - looking like this:
 <pre>
 Essential setup done, here is a summary:
 
@@ -80,11 +81,12 @@ Done
  * 7.1 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
  * 7.2 - (Store a copy of a earlier course template in /srv/mcweb/moodle-course-templates/ for it to appear in the above site)
 
-8. As a summary, the following sites should now be available on your machine:
- * 8.1 - McWeb (McStas) simulator tool at http://192.168.33.159/
- * 8.2 - ssp "self-service password" LDAP pass changer at http://192.168.33.159/ssp
- * 8.3 - Platform course and "bulk" user addition manager at http://192.168.33.159/coursemanage/
- * 8.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
- * 8.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
- * 8.6 - Manually configured Moodle site at http://192.168.33.159/moodle/
- * 8.7 - Manually configured Piwik tracking site at http://192.168.33.159/piwik/  
+8. As a summary, the sites below should now be available on your machine:
+ * 8.0 - An "administration landing page" at http://192.168.33.159/landing/ including the below links:
+  * 8.1 - McWeb (McStas) simulator tool at http://192.168.33.159/
+  * 8.2 - ssp "self-service password" LDAP pass changer at http://192.168.33.159/ssp
+  * 8.3 - Platform course and "bulk" user addition manager at http://192.168.33.159/coursemanage/
+  * 8.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
+  * 8.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
+  * 8.6 - Manually configured Moodle site at http://192.168.33.159/moodle/
+  * 8.7 - Manually configured Piwik tracking site at http://192.168.33.159/piwik/  
