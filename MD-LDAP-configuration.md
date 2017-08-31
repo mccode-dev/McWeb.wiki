@@ -9,7 +9,7 @@
  * Contexts as <pre>ou=users,dc=domainname,dc=basedomain</pre>
  * Input a password change url to the /ssp location of your machine, e.g. https://192.168.33.159/ssp
  * User attribute as <pre>uid</pre>
- * Data mapping - allowing change of email address from the moodle side, keeping name info unchanged!)
+ * Data mapping - allowing change of email address from the moodle side, keeping name info unchanged!
   * First name <pre>cn</pre> (Update on every login, never update external, locked)
   * Surname <pre>sn</pre> (Update on every login, never update external, locked)
   * Email address <pre>mail</pre>(Update on every login, On update, Unlocked)
