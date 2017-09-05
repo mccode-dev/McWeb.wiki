@@ -78,15 +78,14 @@ Done
 6. Next is Piwik, consult http://192.168.33.159/piwik/. Please set up the database with MySQLi access via the account above. Database name could be e.g. piwik, and set up "websites" corresponding to your moodle and mediawiki installations.
 
 7. Optionally now create / restore a Moodle course via 
- * 7.1 - Platform course admin and user upload site at http://192.168.33.159/coursemanage/
+ * 7.1 - Platform course admin and user upload site at http://192.168.33.159/superlogin/
  * 7.2 - (Store a copy of a earlier course template in /srv/mcweb/moodle-course-templates/ for it to appear in the above site)
 
 8. As a summary, the sites below should now be available on your machine:
  * 8.0 - An "administration landing page" at http://192.168.33.159/landing/ including the below links:
   * 8.1 - McWeb (McStas) simulator tool at http://192.168.33.159/
   * 8.2 - ssp "self-service password" LDAP pass changer at http://192.168.33.159/ssp
-  * 8.3 - Platform course and "bulk" user addition manager at http://192.168.33.159/coursemanage/
-  * 8.4 - Platform "userlist" admin site at http://192.168.33.159/login_au/
+  * 8.3 - Platform course, "bulk" user addition, and general user manager at http://192.168.33.159/superlogin/
   * 8.5 - Fully configured Mediawiki site at http://192.168.33.159/wiki/
   * 8.6 - Manually configured Moodle site at http://192.168.33.159/moodle/
   * 8.7 - Manually configured Piwik tracking site at http://192.168.33.159/piwik/  
