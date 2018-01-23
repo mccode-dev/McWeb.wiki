@@ -67,7 +67,7 @@ Done
 www-data@debian:/srv/mcweb/moodle$ moosh plugin-install qtype_algebra 
 Installing
 	name:    qtype_algebra
-	version: 2016012400
+	version: 2017121900
 -->qtype_regexp
 ++ Success ++
 Done
