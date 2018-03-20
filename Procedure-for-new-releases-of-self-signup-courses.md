@@ -7,4 +7,5 @@ Whenever a new release is to be rolled out do the following:
 2) make a new course and retore the course contents with users etc into this course. Rename this course intro-ns legacy
 3) remove all content form course with id=2, BUT NOT THE USERS
 4) restore the newest release of intro-ns (intro-ns_release.mbz) into the course with id=2
+5) Edit course settings to show one topic per page
 
