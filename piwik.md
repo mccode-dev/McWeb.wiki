@@ -1,4 +1,4 @@
-1) Log ind på https://www.e-neutrons.org/piwik/ som admin / Piwik.nmi3
+1) Log ind på https://www.e-neutrons.org/piwik/ som hemmelig/hemmeligt
 
 2) På pull-down menuen til højre for søgeboksen, vælg et af de to “sites”, f.eks. E-NEUTRONS WIKI
 
