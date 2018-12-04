@@ -35,7 +35,7 @@ Download and install mcsimulator.
     $ python manage.py migrate
     $ python manage.py collect_instr
 
-(In order to get mpi, you may need to install packages s.a. <code>openmpi-bin openmpi-doc libopenmpi-dev</code>. Check that all user rights are set to www-data - if not, please:
+(Check that all user rights are set to www-data - if not, please:
 
     $ sudo chown -R www-data:www-data mcvenv McWeb
     $ sudo chmod -R g+w mcvenv McWeb
